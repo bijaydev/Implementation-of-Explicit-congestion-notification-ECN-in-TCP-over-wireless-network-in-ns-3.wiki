@@ -6,4 +6,4 @@
 
 - Completed setting up a github repository for this project.
 - Consulted the course instructor to get advise to start the project.
-- Synchronized the local repository with remote github repository.
+- Synchronized the local repository (ns-3-dev revision number-12733) with remote github repository.
