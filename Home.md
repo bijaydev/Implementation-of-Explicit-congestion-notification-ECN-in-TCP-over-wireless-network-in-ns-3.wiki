@@ -7,3 +7,8 @@
 - Completed setting up a github repository for this project.
 - Consulted the course instructor to get advise to start the project.
 - Synchronized the local repository (ns-3-dev revision number-12733) with remote github repository.
+
+### Week 2 (March 14 - 20, 2017)
+
+- Send the pseudocode to course instructor.
+- Collected the ECN code from Shravya.
