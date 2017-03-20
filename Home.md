@@ -13,3 +13,6 @@
 - Send the pseudocode to course instructor.
 - Collected the ECN code from Shravya.
 - Created header file & cc file.
+- Deleted header & cc file.
+- Modified the NewReno's header & cc files. 
+- Modifications done as suggested by Course Instructor. 
