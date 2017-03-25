@@ -16,3 +16,8 @@
 - Deleted header & cc file.
 - Modified the NewReno's header & cc files. 
 - Modifications done as suggested by Course Instructor. 
+
+### Week 2 (March 21 - 27, 2017)
+
+-Modified ECN Code has been added.
+-Added Wireless ECN code.
