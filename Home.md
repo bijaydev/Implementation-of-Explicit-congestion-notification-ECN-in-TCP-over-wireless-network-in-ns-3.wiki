@@ -17,7 +17,11 @@
 - Modified the NewReno's header & cc files. 
 - Modifications done as suggested by Course Instructor. 
 
-### Week 2 (March 21 - 27, 2017)
+### Week 3 (March 21 - 27, 2017)
 
--Modified ECN Code has been added.
--Added Wireless ECN code.
+- Modified ECN Code has been added.
+- Added Wireless ECN code.
+
+### Week 4 (March 28 - April 3,2017)
+
+- Optimised the Wireless ECN code. 
