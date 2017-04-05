@@ -25,6 +25,6 @@
 ### Week 4 (March 28 - April 3,2017)
 
 - Optimised the Wireless ECN code.
-- Tried to test the WECN  code on wireless dumbbell topology and found out that the WECN loop is not entered during the simulation.
+- Tried to test the WECN  code on wireless dumbbell topology and found out that the WECN loop was not entered during the simulation.
 - Read and the understand the basepaper's experimental topology.
 - Consulted the Course Instructor for getting the advice on creating the basepaper's topology. 
