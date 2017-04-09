@@ -28,3 +28,10 @@
 - Tried to test the WECN  code on wireless dumbbell topology and found out that the WECN loop was not entered during the simulation.
 - Read and the understand the basepaper's experimental topology.
 - Consulted the Course Instructor for getting the advice on creating the basepaper's topology. 
+
+### Week 5 (April 4 - April 10,2017)
+
+- Created example program for WECN using wireless dumbbell topology.
+- Analysis the performance of WECN using different RAA's (arf, aarf, ideal & minstrel).
+- Throughput graphs were plotted for the same and found that WECN performs better than normal ECN for all the four cases.
+- Experimental analysis shows that minstrel gives higher throughput than other 3 RAA's. 
